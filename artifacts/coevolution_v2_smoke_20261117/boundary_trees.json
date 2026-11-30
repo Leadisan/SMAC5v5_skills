@@ -1,0 +1,666 @@
+{
+  "status": "complete",
+  "scope": "diagnostic; local predicate labels, not battle-win labels; no behavioral validation or runtime admission",
+  "trees": [
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g0_candidate",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "ff10f3fd596aace8066c8547e0f66412c0114f47101f526104f6dba1eee8042e",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g0_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 56,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "ff10f3fd596aace8066c8547e0f66412c0114f47101f526104f6dba1eee8042e",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 56,
+          "confidence": 1.0,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g0_none",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "d4ddf0e10d31ad46f6f7756fa67f672fdd2efc2a57c285c5123544aea62fc990",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g0_none",
+      "kind": "local_boundary_label",
+      "training_rows": 56,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "d4ddf0e10d31ad46f6f7756fa67f672fdd2efc2a57c285c5123544aea62fc990",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 56,
+          "confidence": 1.0,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g1_candidate",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "da8534e576ae2f16e09b448d38e2571c2729935f78049eb9408db17e9358f6e5",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g1_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 56,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "da8534e576ae2f16e09b448d38e2571c2729935f78049eb9408db17e9358f6e5",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 56,
+          "confidence": 1.0,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g1_none",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "31a1183565beaff87762c8b51747af93aa2e1cc0d8524e5490d7e5d10f8ff8d5",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g1_none",
+      "kind": "local_boundary_label",
+      "training_rows": 56,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "31a1183565beaff87762c8b51747af93aa2e1cc0d8524e5490d7e5d10f8ff8d5",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 56,
+          "confidence": 1.0,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g2_candidate",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "0ab5fd721aabf7b8050dd497e1ea0dc131c8886f2374ad3adf1cd08c6493fcba",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g2_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 56,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "0ab5fd721aabf7b8050dd497e1ea0dc131c8886f2374ad3adf1cd08c6493fcba",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 56,
+          "confidence": 1.0,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g2_none",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "87ab7dfe6bea23807f2d032e4f0738c9be04c3236722a24ac77e8326cb0bdfda",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1801/g2_none",
+      "kind": "local_boundary_label",
+      "training_rows": 56,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "87ab7dfe6bea23807f2d032e4f0738c9be04c3236722a24ac77e8326cb0bdfda",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 56,
+          "confidence": 1.0,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g0_candidate",
+      "kind": "initiation_label",
+      "training_rows": 1,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "fc6d802ef1068e040da37d60fc537240c2180542db7a419690452ffb1e9bd8f4",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 1,
+          "confidence": 1.0,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": null
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g0_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 62,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "fc6d802ef1068e040da37d60fc537240c2180542db7a419690452ffb1e9bd8f4",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 62,
+          "confidence": 0.9838709677419355,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g0_none",
+      "kind": "initiation_label",
+      "training_rows": 1,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "2a4e0cf86f0470b80b7fc152855c580d6bbe087a4d3494043cd11b0030e0ba8b",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 1,
+          "confidence": 1.0,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": null
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g0_none",
+      "kind": "local_boundary_label",
+      "training_rows": 62,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "2a4e0cf86f0470b80b7fc152855c580d6bbe087a4d3494043cd11b0030e0ba8b",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 62,
+          "confidence": 0.9838709677419355,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g1_candidate",
+      "kind": "initiation_label",
+      "training_rows": 1,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "c832faf4dcf041e27c841f011a385c4146354d62ed6344a3086dd845c923c0af",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 1,
+          "confidence": 1.0,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": null
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g1_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 62,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "c832faf4dcf041e27c841f011a385c4146354d62ed6344a3086dd845c923c0af",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 62,
+          "confidence": 0.9838709677419355,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g1_none",
+      "kind": "initiation_label",
+      "training_rows": 1,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "37f527611b12b58b74efabbe2b85cafcb860b92b57cb96374552d9402731449a",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 1,
+          "confidence": 1.0,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": null
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g1_none",
+      "kind": "local_boundary_label",
+      "training_rows": 62,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "37f527611b12b58b74efabbe2b85cafcb860b92b57cb96374552d9402731449a",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 62,
+          "confidence": 0.9838709677419355,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g2_candidate",
+      "kind": "initiation_label",
+      "training_rows": 1,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "37abb1c7404da146eb6c4440f218e33aed932131d6d1f2e88ae0ccf77a0093b0",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 1,
+          "confidence": 1.0,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": null
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g2_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 62,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "37abb1c7404da146eb6c4440f218e33aed932131d6d1f2e88ae0ccf77a0093b0",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 62,
+          "confidence": 0.9838709677419355,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g2_none",
+      "kind": "initiation_label",
+      "training_rows": 1,
+      "validation_rows": 0,
+      "unknown_rows": 8,
+      "used_in_runtime": false,
+      "log_sha256": "fc04fce100f2ba478fea7db184645af9fc3283bf92dd30a5786f5dfe41f3b110",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 1,
+          "confidence": 1.0,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- class: 0\n",
+      "validation_accuracy": null
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1802/g2_none",
+      "kind": "local_boundary_label",
+      "training_rows": 62,
+      "validation_rows": 8,
+      "unknown_rows": 0,
+      "used_in_runtime": false,
+      "log_sha256": "fc04fce100f2ba478fea7db184645af9fc3283bf92dd30a5786f5dfe41f3b110",
+      "status": "diagnostic_fitted",
+      "depth": 0,
+      "leaves": [
+        {
+          "node": 0,
+          "support": 62,
+          "confidence": 0.9838709677419355,
+          "prediction": "continue"
+        }
+      ],
+      "rules": "|--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g0_candidate",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 9,
+      "used_in_runtime": false,
+      "log_sha256": "108908a762f7649ed92134a3022a6285d4b5aaaeda8197c5200b9dad04452463",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g0_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 64,
+      "validation_rows": 5,
+      "unknown_rows": 1,
+      "used_in_runtime": false,
+      "log_sha256": "108908a762f7649ed92134a3022a6285d4b5aaaeda8197c5200b9dad04452463",
+      "status": "diagnostic_fitted",
+      "depth": 1,
+      "leaves": [
+        {
+          "node": 1,
+          "support": 49,
+          "confidence": 1.0,
+          "prediction": "continue"
+        },
+        {
+          "node": 2,
+          "support": 15,
+          "confidence": 0.7333333333333333,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- protected_hp <= 0.75\n|   |--- class: continue\n|--- protected_hp >  0.75\n|   |--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g0_none",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 9,
+      "used_in_runtime": false,
+      "log_sha256": "f5d9ae1032ad91fbfaa6e22bd660abdf457dc0bc490c112c4fef3b5926403eeb",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g0_none",
+      "kind": "local_boundary_label",
+      "training_rows": 64,
+      "validation_rows": 5,
+      "unknown_rows": 1,
+      "used_in_runtime": false,
+      "log_sha256": "f5d9ae1032ad91fbfaa6e22bd660abdf457dc0bc490c112c4fef3b5926403eeb",
+      "status": "diagnostic_fitted",
+      "depth": 1,
+      "leaves": [
+        {
+          "node": 1,
+          "support": 49,
+          "confidence": 1.0,
+          "prediction": "continue"
+        },
+        {
+          "node": 2,
+          "support": 15,
+          "confidence": 0.7333333333333333,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- protected_hp <= 0.75\n|   |--- class: continue\n|--- protected_hp >  0.75\n|   |--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g1_candidate",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 9,
+      "used_in_runtime": false,
+      "log_sha256": "5c83f46084fca147c6f0afff5cd26d2ad18e40c711679facccae0c3786313ae4",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g1_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 64,
+      "validation_rows": 5,
+      "unknown_rows": 1,
+      "used_in_runtime": false,
+      "log_sha256": "5c83f46084fca147c6f0afff5cd26d2ad18e40c711679facccae0c3786313ae4",
+      "status": "diagnostic_fitted",
+      "depth": 1,
+      "leaves": [
+        {
+          "node": 1,
+          "support": 49,
+          "confidence": 1.0,
+          "prediction": "continue"
+        },
+        {
+          "node": 2,
+          "support": 15,
+          "confidence": 0.7333333333333333,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- protected_hp <= 0.75\n|   |--- class: continue\n|--- protected_hp >  0.75\n|   |--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g1_none",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 9,
+      "used_in_runtime": false,
+      "log_sha256": "5dfa84d5cb56569ab08c21d5f4aa9332a96c5b80e516ca5df94f6bca44114315",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g1_none",
+      "kind": "local_boundary_label",
+      "training_rows": 64,
+      "validation_rows": 5,
+      "unknown_rows": 1,
+      "used_in_runtime": false,
+      "log_sha256": "5dfa84d5cb56569ab08c21d5f4aa9332a96c5b80e516ca5df94f6bca44114315",
+      "status": "diagnostic_fitted",
+      "depth": 1,
+      "leaves": [
+        {
+          "node": 1,
+          "support": 49,
+          "confidence": 1.0,
+          "prediction": "continue"
+        },
+        {
+          "node": 2,
+          "support": 15,
+          "confidence": 0.7333333333333333,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- protected_hp <= 0.75\n|   |--- class: continue\n|--- protected_hp >  0.75\n|   |--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g2_candidate",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 9,
+      "used_in_runtime": false,
+      "log_sha256": "ab072723044cd0981ee1c84438955eec86f5c1323b4a94603e225f44b599ed1a",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g2_candidate",
+      "kind": "local_boundary_label",
+      "training_rows": 64,
+      "validation_rows": 5,
+      "unknown_rows": 1,
+      "used_in_runtime": false,
+      "log_sha256": "ab072723044cd0981ee1c84438955eec86f5c1323b4a94603e225f44b599ed1a",
+      "status": "diagnostic_fitted",
+      "depth": 1,
+      "leaves": [
+        {
+          "node": 1,
+          "support": 49,
+          "confidence": 1.0,
+          "prediction": "continue"
+        },
+        {
+          "node": 2,
+          "support": 15,
+          "confidence": 0.7333333333333333,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- protected_hp <= 0.75\n|   |--- class: continue\n|--- protected_hp >  0.75\n|   |--- class: continue\n",
+      "validation_accuracy": 1.0
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g2_none",
+      "kind": "initiation_label",
+      "training_rows": 0,
+      "validation_rows": 0,
+      "unknown_rows": 9,
+      "used_in_runtime": false,
+      "log_sha256": "4f5fedcb4c0312bb3cabec7bc1756935df74ad9c8e3e8874c8f53f6effe08f40",
+      "status": "insufficient_data"
+    },
+    {
+      "run": "/home/ubuntu/yunpan/RSI-STAR/artifacts/coevolution_v2_smoke_20261117/train/1803/g2_none",
+      "kind": "local_boundary_label",
+      "training_rows": 64,
+      "validation_rows": 5,
+      "unknown_rows": 1,
+      "used_in_runtime": false,
+      "log_sha256": "4f5fedcb4c0312bb3cabec7bc1756935df74ad9c8e3e8874c8f53f6effe08f40",
+      "status": "diagnostic_fitted",
+      "depth": 1,
+      "leaves": [
+        {
+          "node": 1,
+          "support": 49,
+          "confidence": 1.0,
+          "prediction": "continue"
+        },
+        {
+          "node": 2,
+          "support": 15,
+          "confidence": 0.7333333333333333,
+          "prediction": "unknown"
+        }
+      ],
+      "rules": "|--- protected_hp <= 0.75\n|   |--- class: continue\n|--- protected_hp >  0.75\n|   |--- class: continue\n",
+      "validation_accuracy": 1.0
+    }
+  ]
+}

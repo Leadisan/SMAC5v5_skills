@@ -1,0 +1,23 @@
+{
+  "decision": "train",
+  "method": "reference_pair",
+  "feature_set": "contact_clearance",
+  "regression_cost": 1.5,
+  "switch_margin": 0.04,
+  "evidence_ids": [
+    "A",
+    "B"
+  ],
+  "prediction": "在contact_clearance特征下，新开局方向分岔纠错数将升至18次以上、因换向丢失原有成功降至7次以下，且回退率不高于30%；否则证伪。",
+  "status": "frozen",
+  "round": "r002",
+  "usage": {
+    "input_tokens": 647,
+    "output_tokens": 124,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "prompt_sha256": "48ad50c17580bcbf3b3654f2931206559cb8d5467dd1aea6b30c92dc56ba1651",
+  "client_sha256": "a4007f98939adb9581d3ea9dd7f3595fcfc305d29cda86c589894031ac2f215b",
+  "protocol_sha256": "88934b87f9cbd9ba2c5e4a625c365dbd2ea935bfb03367e4502392c5e11112e5"
+}

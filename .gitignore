@@ -1,0 +1,37 @@
+# Environments & binaries
+StarCraftII/
+.conda/
+.conda-py310/
+.venv/
+.venv-coevolution/
+SMAC_skills/sc2_skill_adapter/.venv/
+downloads/
+.tmp*/
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated match outputs, replays & training dumps
+*.SC2Replay
+*.log
+*.out
+*.lock
+*.attempt*
+artifacts/**/games/
+artifacts/**/replays/
+artifacts/**/episodes/
+artifacts/**/tmp/
+artifacts/**/runs/*/nat/
+artifacts/**/runs/*/hard/
+artifacts/**/runs/*/dev_eval*/
+artifacts/**/cache/
+artifacts/**/torchinductor/
+artifacts/**/triton/
+artifacts/smac_skills/smoke_*/
+artifacts/protoss95_glm_20261125/data_g_demo/
+artifacts/protoss95_glm_20261125/trials/games/
+artifacts/tz90_20261129/runs/
+repro_runs/

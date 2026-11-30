@@ -1,0 +1,9 @@
+{
+  "seed": 271000018,
+  "step": 23,
+  "archived_prompt_claim": "负转胜",
+  "verified_baseline": "draw",
+  "verified_changed": "win",
+  "baseline_terminal": "simultaneous elimination after 44 decisions",
+  "delivery": "The third call returned provider quota error 1310 and produced no model answer. Preserve the original prompt fingerprint; use this correction when reusing the evidence."
+}

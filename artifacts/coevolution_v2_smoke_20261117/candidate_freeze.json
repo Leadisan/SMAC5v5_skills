@@ -1,0 +1,31 @@
+{
+  "specs": [
+    {
+      "rationale": "Researcher-defined smoke only: prioritize observable separation; NOT LLM output.",
+      "weights": {
+        "withdraw_distance_gain": 0.05,
+        "cover_target_attack_choice": 0.01,
+        "withdraw_health_loss": 0.025
+      }
+    },
+    {
+      "rationale": "Researcher-defined smoke only: prioritize cover attack submissions; NOT LLM output.",
+      "weights": {
+        "withdraw_distance_gain": 0.01,
+        "cover_target_attack_choice": 0.05,
+        "withdraw_health_loss": 0.025
+      }
+    },
+    {
+      "rationale": "Researcher-defined smoke only: prioritize protected health; NOT LLM output.",
+      "weights": {
+        "withdraw_distance_gain": 0.025,
+        "cover_target_attack_choice": 0.025,
+        "withdraw_health_loss": 0.05
+      }
+    }
+  ],
+  "candidate_source": "artifacts/coevolution_v2_inputs_20261117/smoke_candidates.json",
+  "candidate_sha256": "8cb07158ed3df1e54544b5277fcbe9b82f8b1c4148663dcd942c2fe28103e10e",
+  "protocol_sha256": "bff921d9f2d9447f1f4083a4578660c923a6a57f82976d4495ee8aa26c360416"
+}

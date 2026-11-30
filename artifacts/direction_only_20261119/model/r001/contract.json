@@ -1,0 +1,22 @@
+{
+  "decision": "train",
+  "label_mode": "safe_return",
+  "loss_weight": 1.0,
+  "switch_margin": 0.05,
+  "evidence_ids": [
+    "FIX3",
+    "KEEP2"
+  ],
+  "prediction": "若训练有效，FIX3中网络应在降覆盖的合法方向内排序，优先选出既降覆盖又在四步内回攻的方向4类分支（而非当前强规则已选的方向4但无回攻情形——实际应选出带回攻的降覆盖方向），四拍末血盾提升且回攻冷却重置；KEEP2中因降覆盖方向均致负局且存活血盾仅1.875%，护栏应使其保留停止（覆盖2）方向。若任一前缀上切换后四拍存活率或血盾低于强规则，则本配置证伪。",
+  "status": "frozen",
+  "round": "r001",
+  "usage": {
+    "input_tokens": 565,
+    "output_tokens": 192,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "prompt_sha256": "6c8e86d1ee49629c9509120c2d5dccd77c04452070ae3536545dd460be75c32a",
+  "client_sha256": "d514ac85d015fe062fefa6cc2be5fb0abc335eb8402c657ba2a01fce629be867",
+  "protocol_sha256": "88934b87f9cbd9ba2c5e4a625c365dbd2ea935bfb03367e4502392c5e11112e5"
+}

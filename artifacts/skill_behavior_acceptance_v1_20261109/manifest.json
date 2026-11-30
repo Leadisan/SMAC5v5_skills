@@ -1,0 +1,660 @@
+{
+  "version": 1,
+  "seed": 271000,
+  "env_args": {
+    "continuing_episode": false,
+    "difficulty": "7",
+    "game_version": null,
+    "map_name": "10gen_protoss",
+    "move_amount": 2,
+    "obs_all_health": true,
+    "obs_instead_of_state": false,
+    "obs_last_action": false,
+    "obs_own_health": true,
+    "obs_pathing_grid": false,
+    "obs_terrain_height": false,
+    "obs_timestep_number": false,
+    "reward_death_value": 10,
+    "reward_defeat": 0,
+    "reward_negative_scale": 0.5,
+    "reward_only_positive": true,
+    "reward_scale": true,
+    "reward_scale_rate": 20,
+    "reward_sparse": false,
+    "reward_win": 200,
+    "replay_dir": "",
+    "replay_prefix": "",
+    "conic_fov": false,
+    "use_unit_ranges": true,
+    "min_attack_range": 2,
+    "obs_own_pos": true,
+    "num_fov_actions": 12,
+    "capability_config": {
+      "n_units": 5,
+      "n_enemies": 5,
+      "team_gen": {
+        "dist_type": "weighted_teams",
+        "unit_types": [
+          "stalker",
+          "zealot",
+          "colossus"
+        ],
+        "weights": [
+          0.45,
+          0.45,
+          0.1
+        ],
+        "observe": true
+      },
+      "start_positions": {
+        "dist_type": "surrounded_and_reflect",
+        "p": 0.5,
+        "map_x": 32,
+        "map_y": 32
+      }
+    },
+    "state_last_action": true,
+    "state_timestep_number": false,
+    "step_mul": 8,
+    "heuristic_ai": false,
+    "debug": false,
+    "prob_obs_enemy": 1.0,
+    "action_mask": true,
+    "unit_balance": "native"
+  },
+  "episodes": [
+    {
+      "index": 0,
+      "sc2_seed": 271000,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "zealot",
+            "colossus",
+            "stalker",
+            "zealot",
+            "stalker"
+          ],
+          "enemy_team": [
+            "zealot",
+            "colossus",
+            "stalker",
+            "zealot",
+            "stalker"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              30.959886616061574,
+              1.040113383938427
+            ],
+            [
+              30.959886616061574,
+              1.040113383938427
+            ],
+            [
+              1.4864097619812022,
+              30.513590238018796
+            ],
+            [
+              27.196895451511157,
+              27.196895451511157
+            ],
+            [
+              27.196895451511157,
+              27.196895451511157
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "5844392763d01b5c45e1e8965228e534e9d0c05ae7fd3c495c6487ef331d185b"
+    },
+    {
+      "index": 1,
+      "sc2_seed": 271001,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "zealot",
+            "zealot",
+            "zealot",
+            "zealot",
+            "stalker"
+          ],
+          "enemy_team": [
+            "zealot",
+            "zealot",
+            "zealot",
+            "zealot",
+            "stalker"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              5.199080476607172,
+              7.363737665074886
+            ],
+            [
+              4.772445893443286,
+              9.058472463186835
+            ],
+            [
+              7.596539062758708,
+              15.027070958833445
+            ],
+            [
+              8.498453731504936,
+              7.587045662621989
+            ],
+            [
+              3.386937514799471,
+              16.902596526945192
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              26.800919523392828,
+              7.363737665074886
+            ],
+            [
+              27.227554106556713,
+              9.058472463186835
+            ],
+            [
+              24.40346093724129,
+              15.027070958833445
+            ],
+            [
+              23.501546268495062,
+              7.587045662621989
+            ],
+            [
+              28.61306248520053,
+              16.902596526945192
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "97c8b3fa7eee4cbb0bb0a63c52a2c548a43bd1304ec55608ba595e92620406b2"
+    },
+    {
+      "index": 2,
+      "sc2_seed": 271002,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "zealot",
+            "zealot",
+            "stalker",
+            "stalker",
+            "zealot"
+          ],
+          "enemy_team": [
+            "zealot",
+            "zealot",
+            "stalker",
+            "stalker",
+            "zealot"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              21.08864108130731,
+              21.08864108130731
+            ],
+            [
+              21.08864108130731,
+              21.08864108130731
+            ],
+            [
+              7.205418893029144,
+              24.794581106970856
+            ],
+            [
+              5.739666844365638,
+              5.739666844365638
+            ],
+            [
+              5.739666844365638,
+              5.739666844365638
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "02d6abf9a85c32c23069648e778e0d427c0c392532314c600f77a371116beb7f"
+    },
+    {
+      "index": 3,
+      "sc2_seed": 271003,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "zealot",
+            "zealot",
+            "zealot",
+            "stalker",
+            "stalker"
+          ],
+          "enemy_team": [
+            "zealot",
+            "zealot",
+            "zealot",
+            "stalker",
+            "stalker"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              0.9669573305365962,
+              0.9669573305365962
+            ],
+            [
+              30.345099842623167,
+              30.345099842623167
+            ],
+            [
+              30.345099842623167,
+              30.345099842623167
+            ],
+            [
+              8.600921221010573,
+              23.399078778989427
+            ],
+            [
+              8.600921221010573,
+              23.399078778989427
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "bdb7281018bb83bf0396da2709f1ff5e80b869122ab6958c77a788fb252a608d"
+    },
+    {
+      "index": 4,
+      "sc2_seed": 271004,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "stalker",
+            "zealot",
+            "stalker",
+            "stalker",
+            "zealot"
+          ],
+          "enemy_team": [
+            "stalker",
+            "zealot",
+            "stalker",
+            "stalker",
+            "zealot"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              16.0,
+              16.0
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              19.062343227268453,
+              19.062343227268453
+            ],
+            [
+              19.062343227268453,
+              19.062343227268453
+            ],
+            [
+              10.343149523274006,
+              10.343149523274006
+            ],
+            [
+              10.343149523274006,
+              10.343149523274006
+            ],
+            [
+              10.343149523274006,
+              10.343149523274006
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "2bd851ab41b4d9e3535940bd59fd1a806698a1b7aa89c9a9137a4a3f67a2870b"
+    },
+    {
+      "index": 5,
+      "sc2_seed": 271005,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "stalker",
+            "zealot",
+            "stalker",
+            "stalker",
+            "stalker"
+          ],
+          "enemy_team": [
+            "stalker",
+            "zealot",
+            "stalker",
+            "stalker",
+            "stalker"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              13.88397774008272,
+              22.065791703034783
+            ],
+            [
+              12.558987104981371,
+              7.97493270579513
+            ],
+            [
+              7.718181128108969,
+              17.053677682768406
+            ],
+            [
+              14.733468711220807,
+              23.56871943148779
+            ],
+            [
+              10.85878097362312,
+              3.8938630996309556
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              18.11602225991728,
+              22.065791703034783
+            ],
+            [
+              19.44101289501863,
+              7.97493270579513
+            ],
+            [
+              24.28181887189103,
+              17.053677682768406
+            ],
+            [
+              17.26653128877919,
+              23.56871943148779
+            ],
+            [
+              21.14121902637688,
+              3.8938630996309556
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "c41261ddb83a8b4cdfe44c3ccca502f4b175d1c18aafa18088700b08c870c8a8"
+    },
+    {
+      "index": 6,
+      "sc2_seed": 271006,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "stalker",
+            "colossus",
+            "zealot",
+            "stalker",
+            "stalker"
+          ],
+          "enemy_team": [
+            "stalker",
+            "colossus",
+            "zealot",
+            "stalker",
+            "stalker"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              0.23814106704766358,
+              11.355799598340457
+            ],
+            [
+              10.081720639731998,
+              20.124029662355785
+            ],
+            [
+              12.51888316415586,
+              15.550164326956391
+            ],
+            [
+              1.3807159623521108,
+              27.860331932730034
+            ],
+            [
+              6.4566897768864875,
+              0.8456110326458557
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              31.761858932952336,
+              11.355799598340457
+            ],
+            [
+              21.918279360268002,
+              20.124029662355785
+            ],
+            [
+              19.48111683584414,
+              15.550164326956391
+            ],
+            [
+              30.61928403764789,
+              27.860331932730034
+            ],
+            [
+              25.54331022311351,
+              0.8456110326458557
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "6097555a67e78911469466b729cd1890c24376ed42ade8826605deba36fe5c4b"
+    },
+    {
+      "index": 7,
+      "sc2_seed": 271007,
+      "episode_config": {
+        "team_gen": {
+          "ally_team": [
+            "stalker",
+            "stalker",
+            "zealot",
+            "stalker",
+            "zealot"
+          ],
+          "enemy_team": [
+            "stalker",
+            "stalker",
+            "zealot",
+            "stalker",
+            "zealot"
+          ],
+          "id": 0
+        },
+        "ally_start_positions": {
+          "item": [
+            [
+              5.82421806141191,
+              15.535113457220774
+            ],
+            [
+              8.44320654435199,
+              10.34863927968345
+            ],
+            [
+              7.67628474132409,
+              8.792342620065519
+            ],
+            [
+              11.300381321122037,
+              11.567806177511248
+            ],
+            [
+              7.978674729530681,
+              8.906877601776838
+            ]
+          ],
+          "id": 0
+        },
+        "enemy_start_positions": {
+          "item": [
+            [
+              26.175781938588088,
+              15.535113457220774
+            ],
+            [
+              23.556793455648013,
+              10.34863927968345
+            ],
+            [
+              24.32371525867591,
+              8.792342620065519
+            ],
+            [
+              20.69961867887796,
+              11.567806177511248
+            ],
+            [
+              24.02132527046932,
+              8.906877601776838
+            ]
+          ],
+          "id": 0
+        }
+      },
+      "sha256": "cca5c5b12db4cb25b711e88ebb625e3e2f6e5ae2c3c9baffac0f97532697be55"
+    }
+  ],
+  "sha256": "84c1218ef61534488d7cf8882ba78cded646db3fef277aeddd566dff623bb4f4"
+}
